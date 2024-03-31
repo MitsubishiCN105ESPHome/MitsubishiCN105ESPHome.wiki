@@ -20,9 +20,9 @@
 | 0x09  | power  |
 | 0x10  | unknown  |
 | 0x20  |  |
+| 0x21  |  |
 | 0x22  |  |
-
-
+| 0x1F  |  |
 New Info (I think)
 
 1. `From Kumo = FC 41 01 30 10 07 01 00 AC 00 00 00 00 00 00 00 00 00 00 00 00 CA `
