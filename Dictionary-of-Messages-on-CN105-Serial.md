@@ -86,4 +86,11 @@ I put the Thermal Off Fan in Selectable in Cool and Heat
     From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
     Fromd Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
     From Pump Str	message	FC 62 01 30 10 02 00 00 01 01 0D 00 00 00 00 83 A4 46 00 00 00 DF 
+ ---
+
+Setting minimum cool value
+
+    name	type	hex
+    From Kumo Str	FC 41 01 30 10 07 01 00 AD 00 00 00 00 00 00 00 00 00 00 00 00 C9 
+    From Pump Str	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
 
