@@ -94,3 +94,21 @@ Setting minimum cool value
     From Kumo Str	FC 41 01 30 10 07 01 00 AD 00 00 00 00 00 00 00 00 00 00 00 00 C9 
     From Pump Str	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
 
+---
+
+Setting some value in position 1 (I dont know what that means!)
+
+    name	type	hex
+    Fromd Kumo Str	message	FC 42 01 30 10 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 
+    From Pump Str	message	FC 62 01 30 10 09 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 53 
+    Fromd Kumo Str	message	FC 41 01 30 10 1F 07 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 B8 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+    Fromd Kumo Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 A9 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+    Fromd Kumo Str	message	FC 42 01 30 10 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5D 
+    From Pump Str	message	FC 62 01 30 10 20 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 99 
+    Fromd Kumo Str	message	FC 42 01 30 10 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5B 
+    From Pump Str	message	FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 
+    Fromd Kumo Str	message	FC 41 01 30 10 01 01 00 01 00 00 00 00 00 00 00 00 00 00 80 00 FB 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+
