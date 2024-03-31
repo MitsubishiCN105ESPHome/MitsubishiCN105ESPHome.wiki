@@ -209,7 +209,7 @@ Auto Fan speed setting 1 - f5
 
 ***
 
-This somehow marks the prohibits to disable change in power and mode...
+This somehow marks the prohibits to disable change in power (I have a sneaking suspicious this is managed by the adapter, not the unit)
 
     name	type	hex
     Fromd Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
