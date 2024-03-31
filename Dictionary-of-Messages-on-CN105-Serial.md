@@ -10,6 +10,7 @@
 # Byte 5
 | Value  | Command |
 | ------------- | ------------- |
+| 0x01  | related to heat/cool I think |
 | 0x02  | settings  |
 | 0x03  | room temperature  |
 | 0x04  | unknown |
@@ -25,7 +26,14 @@
 | 0x1F  |  |
 
 New Info (I think)
+--
 
+    name	type	hex
+    Fromd Kumo Str	message	FC 41 01 30 10 01 07 00 01 01 00 00 00 00 00 00 00 00 00 A7 00 CD 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+
+
+--
 1. `From Kumo = FC 41 01 30 10 07 01 00 AC 00 00 00 00 00 00 00 00 00 00 00 00 CA `
 1. `From Pump = FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E `
 
