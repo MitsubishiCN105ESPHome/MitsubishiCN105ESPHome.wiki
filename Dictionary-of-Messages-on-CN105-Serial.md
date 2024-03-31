@@ -48,6 +48,7 @@ New Info (I think)
 ---
 
 Trying to see what 0x04 is about..
+
     name	type	hex
     From Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
     From Pump Str	message	FC 62 01 30 10 02 00 00 01 01 1C 00 00 00 00 83 A7 46 00 00 00 CD 
