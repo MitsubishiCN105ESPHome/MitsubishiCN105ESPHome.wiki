@@ -3,9 +3,9 @@
 | Direction  | Byte | Meaning |
 | ------------- | ------------- | ------------- |
 | From Kumo  |  42  | |
-| From Kumo  |  62  | |
+| From Pump  |  62  | |
 | From Kumo  |  41  | |
-| From Kumo  |  61  | |
+| From Pump  |  61  | |
 
 # Byte 5
 | Value  | Command |
