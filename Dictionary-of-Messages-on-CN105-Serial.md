@@ -207,3 +207,48 @@ Auto Fan speed setting 1 - f5
 
     Fromd Kumo Str	message	FC 41 01 30 10 21 1C (21) 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 A8
 
+***
+
+This somehow marks the prohibits to disable change in power and mode...
+
+    name	type	hex
+    Fromd Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
+    From Pump Str	message	FC 62 01 30 10 02 00 00 01 01 15 06 03 00 00 83 B5 46 00 00 00 BD 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 79 
+    From Pump Str	message	FC 62 01 30 10 04 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 D9 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7A 
+    From Pump Str	message	FC 62 01 30 10 03 00 00 0E 00 88 B0 B0 FE 42 00 09 E4 8C 00 00 AB 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 
+    From Pump Str	message	FC 62 01 30 10 09 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 4F 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
+    From Pump Str	message	FC 62 01 30 10 02 00 00 01 01 15 06 03 00 00 83 B5 46 00 00 00 BD 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 79 
+    From Pump Str	message	FC 62 01 30 10 04 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 D9 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7A 
+    From Pump Str	message	FC 62 01 30 10 03 00 00 0E 00 88 B0 B0 FE 42 00 09 E4 8C 00 00 AB 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 
+    From Pump Str	message	FC 62 01 30 10 09 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 4F 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
+    From Pump Str	message	FC 62 01 30 10 02 00 00 01 01 15 06 03 00 00 83 B5 46 00 00 00 BD 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 79 
+    From Pump Str	message	FC 62 01 30 10 04 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 D9 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7A 
+    From Pump Str	message	FC 62 01 30 10 03 00 00 0E 00 88 B0 B0 FE 42 00 09 E4 8C 00 00 AB 
+
+    Fromd Kumo Str	message	FC 42 01 30 10 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 
+    From Pump Str	message	FC 62 01 30 10 09 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 4F 
+
+    Fromd Kumo Str	message	FC 41 01 30 10 07 01 00 B0 00 00 00 00 00 00 00 00 00 00 00 00 C6 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+ 
+
