@@ -180,4 +180,15 @@ low in heat, stop in cool
 
     From Pump Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 A9
 
+Auto Fan speed setting 2 - f5
+
+    Fromd Kumo Str	message	FC 41 01 30 10 21 1C (22) 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 A7  = fan (5) 2
+
+Auto Fan speed setting 3 - f5
+
+    Fromd Kumo Str	message	FC 41 01 30 10 21 1C (23) 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 A6  = fan (5) 3
+
+Auto Fan speed setting 1 - f5
+
+    Fromd Kumo Str	message	FC 41 01 30 10 21 1C (21) 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 A8
 
