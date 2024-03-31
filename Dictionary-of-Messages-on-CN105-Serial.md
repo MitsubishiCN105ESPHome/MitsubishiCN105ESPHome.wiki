@@ -46,6 +46,18 @@ New Info (I think)
 1. `From Pump = FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E` 
 
 ---
+
+Trying to see what 0x04 is about..
+    name	type	hex
+    From Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
+    From Pump Str	message	FC 62 01 30 10 02 00 00 01 01 1C 00 00 00 00 83 A7 46 00 00 00 CD 
+    From Kumo Str	message	FC 42 01 30 10 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 79 
+    From Pump Str	message	FC 62 01 30 10 04 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 D9 
+    From Kumo Str	message	FC 42 01 30 10 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7A 
+    From Pump Str	message	FC 62 01 30 10 03 00 00 0D 00 94 AE AE FE 42 00 09 E1 D9 00 00 5A 
+
+
+---
 I put the Thermal Off Fan in Extra Low in Heat
 
 
