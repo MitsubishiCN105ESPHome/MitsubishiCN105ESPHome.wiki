@@ -25,6 +25,34 @@
 | 0x22  |  |
 | 0x1F  |  |
 
+***
+
+extra settings that are available on my testing unit (I got this by setting them in the kumo app and seeing what changed in the json)
+
+* 1 = power on after failure 
+* 3 =
+* 4 =
+* 5 = auto energy save
+* 7 = filter_alerts (never seen this work)
+* 8 = Auto Fan (speed setting)
+* 9 = pla_outlets
+* 10 = filter_type
+* 11 = pressure2
+* in doubt 12 = electric_heater2
+* 13 = humidifier
+* 15 = frost_temp
+* 16 = humidifier_modifier
+* 17 = defrost control
+* 23 = Airflow Oscillate Mode
+* 24 = Heating Mode Temperature Offset
+* 25 = thermal_off1 (seems to get to the same thing as the cool / heat fan - might be the right want to set)
+* 27 = thermal_off2 (seems to get to the same thing as the cool / heat fan - might be the right want to set)
+
+see: https://www.rfwel.com/downloads/MRCH1.pdf
+
+***
+
+
 New Info (I think)
 --
 
