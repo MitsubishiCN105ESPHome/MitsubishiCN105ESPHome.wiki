@@ -27,7 +27,7 @@
 
 ***
 
-extra settings that are available on my testing unit (I got this by setting them in the kumo app and seeing what changed in the json)
+extra settings that are available on my testing unit (I got this by setting them in the kumo app and seeing what changed in the json) but I am not sure how much the device pays attention to them. Still not finding the way to change the deadband :(
 
 * 1 = power on after failure 
 * 3 =
@@ -47,6 +47,29 @@ extra settings that are available on my testing unit (I got this by setting them
 * 24 = heating_offset - Heating Mode Temperature Offset 
 * 25 = thermal_off1 (seems to get to the same thing as the cool / heat fan - might be the right want to set)
 * 27 = thermal_off2 (seems to get to the same thing as the cool / heat fan - might be the right want to set)
+
+what is in the json
+
+    restart_after_outage: 0
+    vent_air: 0
+    voltage: 0
+    energy_save: 0
+    filter_alerts: 0
+    auto_fan: 0
+    pla_outlets: 0
+    filter_type: 0
+    frost_temp: 0
+    defrost: 0
+    oscillate: 0
+    heating_offset: 0
+    thermal_off1: 0
+    thermal_off2: 0
+    pressure1: 0
+    pressure2: 0
+    electric_heater1: 0
+    electric_heater2: 0
+    humidifier: 0
+    humidifier_modifier: 0
 
 see: https://www.rfwel.com/downloads/MRCH1.pdf - but not all of them are the same!
 
