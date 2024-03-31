@@ -251,4 +251,13 @@ This somehow marks the prohibits to disable change in power (I have a sneaking s
     Fromd Kumo Str	message	FC 41 01 30 10 07 01 00 B0 00 00 00 00 00 00 00 00 00 00 00 00 C6 
     From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
  
+***
+
+I think this is changing if dry mode works or not (toggle?)
+
+    name	type	hex
+    From Kumo Str	message	FC 41 01 30 10 07 01 00 B2 00 00 00 00 00 00 00 00 00 00 00 00 C4 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+
+
 
