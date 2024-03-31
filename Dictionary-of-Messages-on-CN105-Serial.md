@@ -101,8 +101,8 @@ I put the Thermal Off Fan in Selectable in Cool and Heat
     From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
     Fromd Kumo Str	message	FC 42 01 30 10 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5D 
     From Pump Str	message	FC 62 01 30 10 20 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 99 
-    Fromd Kumo Str	message	FC 42 01 30 10 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5B 
-    From Pump Str	message	FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 
+**    Fromd Kumo Str	message	FC 42 01 30 10 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5B **
+    **From Pump Str	message	FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 **
     Fromd Kumo Str	message	FC 41 01 30 10 01 01 00 01 00 00 00 00 00 00 00 00 00 00 80 00 FB 
     From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
     Fromd Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
@@ -132,4 +132,21 @@ Setting some value in position 1 (I dont know what that means!)
     From Pump Str	message	FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 
     Fromd Kumo Str	message	FC 41 01 30 10 01 01 00 01 00 00 00 00 00 00 00 00 00 00 80 00 FB 
     From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+
+---
+
+some settings
+
+https://www.rfwel.com/downloads/MRCH1.pdf
+
+to get them
+
+    From Kumo FC 42 01 30 10 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5B
+    From Pump fC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6c 70 00 87 
+
+
+| byte | example | function | info |
+| ------------- | ------------- |  ------------- | ------------- |
+| 5 | 1c | 107 | Change Filter Duration 1=100 Hours, 2=2500 Hours, 3=OFF |
+| 16 | 6C | 125 | Thermal Off Fan Operation (Heat Mode) 1=Extra Low 2=Stop =3 Selectable Fan Speed
 
