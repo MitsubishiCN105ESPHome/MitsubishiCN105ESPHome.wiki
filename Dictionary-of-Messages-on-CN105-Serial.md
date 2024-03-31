@@ -28,9 +28,17 @@
 New Info (I think)
 --
 
+
+
     name	type	hex
     Fromd Kumo Str	message	FC 41 01 30 10 01 07 00 01 01 00 00 00 00 00 00 00 00 00 A7 00 CD 
     From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+
+DEFROST in 0x09
+
+    name	type	hex
+    Fromd Kumo Str	message	FC 42 01 30 10 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 
+    From Pump Str	message	FC 62 01 30 10 09 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 52 
 
 
 --
