@@ -1,13 +1,20 @@
-Byte 1
+# Byte 1
 
-From Kumo = 42
-From Pump = 62
+| Direction  | Byte | Meaning |
+| ------------- | ------------- | ------------- |
+| From Kumo  |  42  | |
+| From Kumo  |  62  | |
+| From Kumo  |  41  | |
+| From Kumo  |  61  | |
 
-Byte 5 aka Command
-02
-03
-04
-09
+# Byte 5
+| Value  | Command |
+| ------------- | ------------- |
+| 0x02  | Content Cell  |
+| 0x03  | Content Cell  |
+| 0x04  | Content Cell  |
+| 0x09  | Content Cell  |
+
 
 New Info (I think)
 
