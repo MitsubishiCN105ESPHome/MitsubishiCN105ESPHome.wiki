@@ -38,17 +38,17 @@ extra settings that are available on my testing unit (I got this by setting them
 * 9 = pla_outlets
 * 10 = filter_type
 * 11 = pressure2
-* in doubt 12 = electric_heater2
+* 12 = 
 * 13 = humidifier
 * 15 = frost_temp
 * 16 = humidifier_modifier
 * 17 = defrost control
-* 23 = Airflow Oscillate Mode
-* 24 = Heating Mode Temperature Offset
+* 23 = electric_heater1
+* 24 = heating_offset - Heating Mode Temperature Offset 
 * 25 = thermal_off1 (seems to get to the same thing as the cool / heat fan - might be the right want to set)
 * 27 = thermal_off2 (seems to get to the same thing as the cool / heat fan - might be the right want to set)
 
-see: https://www.rfwel.com/downloads/MRCH1.pdf
+see: https://www.rfwel.com/downloads/MRCH1.pdf - but not all of them are the same!
 
 ***
 
