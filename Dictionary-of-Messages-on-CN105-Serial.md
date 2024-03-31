@@ -43,3 +43,46 @@ New Info (I think)
 --
 1. `From Kumo = FC 41 01 30 10 07 01 00 AD 00 00 00 00 00 00 00 00 00 00 00 00 C9` 
 1. `From Pump = FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E` 
+
+---
+I put the Thermal Off Fan in Extra Low in Heat
+
+
+    name	type	hex
+    From Kumo Str	message	FC 41 01 30 10 07 01 00 AD 00 00 00 00 00 00 00 00 00 00 00 00 C9 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+    From Kumo Str	message	FC 41 01 30 10 1F 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 BB 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+    From Kumo Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 65 68 6C 70 00 A8 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+    From Kumo Str	message	FC 42 01 30 10 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5D 
+    From Pump Str	message	FC 62 01 30 10 20 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 99 
+    From Kumo Str	message	FC 42 01 30 10 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5B 
+    From Pump Str	message	FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 
+    From Kumo Str	message	FC 41 01 30 10 01 01 00 01 00 00 00 00 00 00 00 00 00 00 80 00 FB 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+    From Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
+    From Pump Str	message	FC 62 01 30 10 02 00 00 01 01 0D 00 00 00 00 83 A4 46 00 00 00 DF 
+    From Kumo Str	message	FC 42 01 30 10 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 79 
+    From Pump Str	message	FC 62 01 30 10 04 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 D9 
+
+---
+I put the Thermal Off Fan in Selectable in Cool and Heat
+
+
+    name	type	hex
+    Fromd Kumo Str	message	FC 42 01 30 10 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 
+    From Pump Str	message	FC 62 01 30 10 09 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 53 
+    Fromd Kumo Str	message	FC 41 01 30 10 1F 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 BB 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+    Fromd Kumo Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 67 68 6D 70 00 A5 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+    Fromd Kumo Str	message	FC 42 01 30 10 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5D 
+    From Pump Str	message	FC 62 01 30 10 20 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 99 
+    Fromd Kumo Str	message	FC 42 01 30 10 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5B 
+    From Pump Str	message	FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 
+    Fromd Kumo Str	message	FC 41 01 30 10 01 01 00 01 00 00 00 00 00 00 00 00 00 00 80 00 FB 
+    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+    Fromd Kumo Str	message	FC 42 01 30 10 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7B 
+    From Pump Str	message	FC 62 01 30 10 02 00 00 01 01 0D 00 00 00 00 83 A4 46 00 00 00 DF 
+
