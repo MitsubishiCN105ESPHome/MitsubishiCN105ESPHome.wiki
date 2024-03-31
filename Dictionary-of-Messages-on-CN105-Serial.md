@@ -145,52 +145,39 @@ to get them
     From Pump FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 
 
 
+this table is not right, it is a mess, as I figure this out from the strings
+
 | message command | byte | example | function | info |
 | ------------- | ------------- |  ------------- | ------------- | ------------- |
 | 0x21 | 16 | 65 | ?? | Thermal Off Fan Operation (Heat Mode) 1=Extra Low |
 | 0x21 | 16 | 66 |    | Thermal Off Fan Operation (Heat Mode) 2=Stop |
 | 0x21 | 16 | 67 |    | Thermal Off Fan Operation (Heat Mode) 3=Selectable Fan Speed |
-
+| 0x21 | 18 | 6B | ?? | Thermal Off Fan Operation (Cool Mode) 1=Extra Low |
+| 0x21 | 18 | 6E |    | Thermal Off Fan Operation (Cool Mode) 2=Stop |
+| 0x21 | 18 | 6D |    | Thermal Off Fan Operation (Cool Mode) 3=Selectable Fan Speed |
 
 extra low in heat
 
-    name	type	hex
-    Fromd Kumo Str	message	FC 41 01 30 10 1F 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 BB 
-    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
     Fromd Kumo Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 65 68 6C 70 00 A8 
-    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
-    Fromd Kumo Str	message	FC 42 01 30 10 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5D 
-    From Pump Str	message	FC 62 01 30 10 20 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 99 
-    Fromd Kumo Str	message	FC 42 01 30 10 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5B 
-    From Pump Str	message	FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 
-    Fromd Kumo Str	message	FC 41 01 30 10 01 01 00 01 00 00 00 00 00 00 00 00 00 00 80 00 FB 
-    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
 
 stop in heat
 
-    name	type	hex
-    Fromd Kumo Str	message	FC 41 01 30 10 1F 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 BB 
-    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
     Fromd Kumo Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 66 68 6C 70 00 A7 
-    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
-    Fromd Kumo Str	message	FC 42 01 30 10 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5D 
-    From Pump Str	message	FC 62 01 30 10 20 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 99 
-    Fromd Kumo Str	message	FC 42 01 30 10 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5B 
-    From Pump Str	message	FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 
-    Fromd Kumo Str	message	FC 41 01 30 10 01 01 00 01 00 00 00 00 00 00 00 00 00 00 80 00 FB 
-    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+
+stop in cool and heat
+
+    From Pump Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 66 68 6E 70 00 A5
+
+stop in cool
+
+    From Pump Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 64 68 6E 70 00 A7
 
 selectable in heat and cold
 
-    name	type	hex
-    Fromd Kumo Str	message	FC 41 01 30 10 1F 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 BB 
-    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
     Fromd Kumo Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 67 68 6D 70 00 A5 
-    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
-    Fromd Kumo Str	message	FC 42 01 30 10 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5D 
-    From Pump Str	message	FC 62 01 30 10 20 04 08 0C 10 14 18 3C 40 44 48 4C 50 54 58 00 99 
-    Fromd Kumo Str	message	FC 42 01 30 10 22 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5B 
-    From Pump Str	message	FC 62 01 30 10 22 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 87 
-    Fromd Kumo Str	message	FC 41 01 30 10 01 01 00 01 00 00 00 00 00 00 00 00 00 00 80 00 FB 
-    From Pump Str	message	FC 61 01 30 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 
+
+low in heat, stop in cool
+
+    From Pump Str	message	FC 41 01 30 10 21 1C 20 24 28 2C 30 34 38 5C 60 64 68 6C 70 00 A9
+
 
