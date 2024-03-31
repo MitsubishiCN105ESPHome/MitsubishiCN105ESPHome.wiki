@@ -40,6 +40,9 @@ DEFROST in 0x09
     Fromd Kumo Str	message	FC 42 01 30 10 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 
     From Pump Str	message	FC 62 01 30 10 09 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 52 
 
+NORMAL in 0x09
+    From Pump Str	message	FC 62 01 30 10 09 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 51
+
 
 --
 1. `From Kumo = FC 41 01 30 10 07 01 00 AC 00 00 00 00 00 00 00 00 00 00 00 00 CA `
