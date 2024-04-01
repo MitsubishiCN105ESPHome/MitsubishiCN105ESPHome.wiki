@@ -20,10 +20,12 @@
 | 0x08  | unknown |
 | 0x09  | power  |
 | 0x10  | unknown  |
-| 0x20  |  |
-| 0x21  |  |
-| 0x22  |  |
-| 0x1F  |  |
+| 0x20  |  extra settings group 1 |
+| 0x21  |  extra settings group 2 |
+| 0x22  |  extra settings group 3 |
+| 0x1F  |  extra settings group 4 |
+
+the extra settings group X are my name, I have no idea what is happening in them as I can only seem some of the info in the json or app.
 
 ***
 
